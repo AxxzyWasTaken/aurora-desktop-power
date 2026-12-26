@@ -1,0 +1,16 @@
+# Drop-in snippet for vanilla Arch Linux / Arch Linux ARM (ALARM) hyprland 0.57.2 PKGBUILD.
+# Requires aquamarine 0.16.0 built with aquamarine-0.16.0-aurora-power.patch first.
+# Copy patches/hyprland/vanilla/hyprland-0.57.2-aurora-power.patch next to PKGBUILD,
+# then merge the additions below into source=(), sha256sums=(), and prepare().
+
+source+=(
+  'hyprland-0.57.2-aurora-power.patch'
+)
+
+sha256sums+=(
+  'd4d0132e98d0f4e6795d76dff906df7ca4af407c8032cb015ec6b4109717bbc5'
+)
+
+# Inside prepare():
+#   cd "Hyprland-$pkgver"   # or hyprland-source for the release tarball
+#   patch -Np1 --fuzz=0 -i "$srcdir/hyprland-0.57.2-aurora-power.patch"

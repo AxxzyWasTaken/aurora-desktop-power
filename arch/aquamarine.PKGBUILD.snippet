@@ -1,0 +1,17 @@
+# Drop-in snippet for vanilla Arch Linux / Arch Linux ARM (ALARM) aquamarine 0.16.0 PKGBUILD.
+# Copy patches/aquamarine/vanilla/aquamarine-0.16.0-aurora-power.patch next to PKGBUILD,
+# then merge the additions below into source=(), sha256sums=(), and prepare().
+
+source+=(
+  'aquamarine-0.16.0-aurora-power.patch'
+)
+
+sha256sums+=(
+  'f05dc576485228445beba30f3c5c3ac7e122e7c6bda03e8437b58cbfb48f0cc9'
+)
+
+# Inside prepare():
+#   cd "$pkgname-$pkgver"
+#   patch -Np1 --fuzz=0 -i "$srcdir/aquamarine-0.16.0-aurora-power.patch"
+#
+# Note: Build and install aquamarine BEFORE building hyprland with the companion patch.

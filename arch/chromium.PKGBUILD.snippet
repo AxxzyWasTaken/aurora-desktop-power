@@ -1,0 +1,15 @@
+# Drop-in snippet for Arch Linux / Arch Linux ARM (ALARM) chromium 159.0.8154.112 PKGBUILD.
+# Copy patches/chromium/chromium-159-wayland-video-overlay.patch next to PKGBUILD,
+# then merge the additions below into source=(), sha256sums=(), and prepare().
+
+source+=(
+  'chromium-159-wayland-video-overlay.patch'
+)
+
+sha256sums+=(
+  'e167802839b1415a82718a9a8e7da332c0f51ac517db15cd017bcdc3207e1f91'
+)
+
+# Inside prepare():
+#   cd "chromium-$pkgver"
+#   patch -Np1 --fuzz=0 -i "$srcdir/chromium-159-wayland-video-overlay.patch"
