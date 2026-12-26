@@ -5,8 +5,9 @@ beaa52a27654fc416ed65e816609d471267c26c8806cb8cd402f804915695a9c  patches/aquama
 f05dc576485228445beba30f3c5c3ac7e122e7c6bda03e8437b58cbfb48f0cc9  patches/aquamarine/vanilla/aquamarine-0.16.0-aurora-power.patch
 e294d3a30de5d3548abd3866956f625119f441b5e509b9e8db72fd60e574edda  patches/hyprland/hypr-23.11-23.12-hdr-browser-underlay.patch
 00d0ac4c584ef326b16a9caeffbb85753e437aa3730063104efc9296240e8437  patches/hyprland/hypr-23.13-retina-trackpad-render-opt.patch
+2d5b7791f12bd45d80e69e86c746bbcabb3e2cfd0b4818ca84e85b14fd47e774  patches/hyprland/hypr-23.14-wayland-damage-subsurface-fixes.patch
 04e66bc9fc45182a09bc62498c99e45d60b768da4d4ac7be302acbd263bcfb32  patches/hyprland/hypr-23.9-23.10-power-wave.patch
 b00c507880257d2608ab6d09f0806ee66be7fce1a5b6820bb16d3704cbf388c7  patches/hyprland/hypr-vrr-yuv-outfb-underlay-power.patch
 3eb2e1da7b604abf3210277efc66e26c62874a3beab633cea6b7834febf5f5de  patches/hyprland/hypr-xwayland-fs-hidpi-opaque.patch
-d4d0132e98d0f4e6795d76dff906df7ca4af407c8032cb015ec6b4109717bbc5  patches/hyprland/vanilla/hyprland-0.57.2-aurora-power.patch
+d1c66d162954a56f4d15e70b2f3fdb7f5442eecd56c91e8bd61c546cd4d69206  patches/hyprland/vanilla/hyprland-0.57.2-aurora-power.patch
 e167802839b1415a82718a9a8e7da332c0f51ac517db15cd017bcdc3207e1f91  patches/chromium/chromium-159-wayland-video-overlay.patch

@@ -3,3 +3,4 @@ hypr-vrr-yuv-outfb-underlay-power.patch
 hypr-23.9-23.10-power-wave.patch
 hypr-23.11-23.12-hdr-browser-underlay.patch
 hypr-23.13-retina-trackpad-render-opt.patch
+hypr-23.14-wayland-damage-subsurface-fixes.patch
